@@ -1,8 +1,10 @@
 Creamos un nuevo componente: Cabecera.vue
 
+# hola
+
 Copiamos:
 
-<template>
+`<template>`
 	<div>
 		<b-button variant="danger">Ejemplo</b-button>
 	</div>
