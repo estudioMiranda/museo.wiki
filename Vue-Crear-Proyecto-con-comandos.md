@@ -38,19 +38,3 @@ CON LÍNEAS DE COMANDO
  							$ npm run serve
 					
 				 
-CON UI (INTERFAZ DE USUARIO)
-
-	vue ui
-		
-	Create
-
-	Create a new proyect here
-
-	Nombre del Proyecto/Carpeta
-
-	Seleccionar
-		
-		Babel
-		Router
-		Vuex
-		
