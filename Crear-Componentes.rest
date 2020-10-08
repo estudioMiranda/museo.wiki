@@ -17,6 +17,7 @@ Copiamos:
 </script>
 
 Importamos al archivo:
+
 <script>
 
 import NombreComponente from '@/components/NombreComponente.vue'
