@@ -18,6 +18,7 @@ Copiamos:
 
 Importamos al archivo:
 <script>
+
 import NombreComponente from '@/components/NombreComponente.vue'
 
 export default {
